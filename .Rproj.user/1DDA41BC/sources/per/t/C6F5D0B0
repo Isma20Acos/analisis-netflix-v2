@@ -1,0 +1,26 @@
+{
+    "id": "C6F5D0B0",
+    "path": "C:/Users/thiag/OneDrive/Escritorio/netflix-analysis-r/scripts/01_limpieza_y_exploracion.R",
+    "project_path": "scripts/01_limpieza_y_exploracion.R",
+    "type": "r_source",
+    "hash": "669927865",
+    "contents": "",
+    "dirty": false,
+    "created": 1771252568755.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "4,0",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1772457807,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1772457807431,
+    "read_only": false,
+    "read_only_alternatives": []
+}
